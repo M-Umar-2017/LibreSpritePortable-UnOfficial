@@ -1,0 +1,1 @@
+# LibreSpritePortable--UnOfficial-Portableapps.com-Version
