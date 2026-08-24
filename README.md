@@ -46,13 +46,13 @@ LibreSprite is distributed under the **GNU General Public License version 2**. T
 
 | Component | Version | Official resource |
 |---|---:|---|
-| LibreSprite Windows x86_64 | 1.1 stable | [LibreSprite v1.1 release][6] |
-| PortableApps.com Format | 3.9 | [Format specification][1] |
-| PortableApps.com Launcher | 2.2.9 | [Launcher product page][4] |
-| PortableApps.com Installer | 3.9.18 | [Installer product page][5] |
-| PortableApps.com Application Template | 3.9.2 | [Official template download][8] |
+| LibreSprite Windows x86_64 | 1.1 stable | [LibreSprite v1.1 release](https://github.com/LibreSprite/LibreSprite/releases/tag/v1.1) |
+| PortableApps.com Format | 3.9 | [Format specification](https://portableapps.com/development/portableapps.com_format) |
+| PortableApps.com Launcher | 2.2.9 | [Launcher product page](https://portableapps.com/apps/development/portableapps.com_launcher) |
+| PortableApps.com Installer | 3.9.18 | [Installer product page](https://portableapps.com/apps/development/portableapps.com_installer) |
+| PortableApps.com Application Template | 3.9.2 | [Official template download](https://downloads.sourceforge.net/portableapps/PortableApps.com_Application_Template_3.9.2.zip) |
 
-The official LibreSprite project and its source code are available in the [LibreSprite repository][7]. Support for the project is available through [LibreSprite's Liberapay page][9].
+The official LibreSprite project and its source code are available in the [LibreSprite repository](https://github.com/LibreSprite/LibreSprite). Support for the project is available through [LibreSprite's Liberapay page](https://liberapay.com/LibreSprite/).
 
 ## SHA-256 checksums
 
@@ -89,12 +89,12 @@ LibreSpritePortable/
 
 ## References
 
-[1]: https://portableapps.com/development/portableapps.com_format "PortableApps.com Format specification"
-[2]: https://portableapps.com/manuals/PortableApps.comLauncher/ "PortableApps.com Launcher manual"
-[3]: https://portableapps.com/manuals/PortableApps.comLauncher/topics/checklist.html "PortableApps.com Launcher release checklist"
-[4]: https://portableapps.com/apps/development/portableapps.com_launcher "PortableApps.com Launcher 2.2.9"
-[5]: https://portableapps.com/apps/development/portableapps.com_installer "PortableApps.com Installer 3.9.18"
-[6]: https://github.com/LibreSprite/LibreSprite/releases/tag/v1.1 "LibreSprite v1.1 release"
-[7]: https://github.com/LibreSprite/LibreSprite "LibreSprite official repository"
-[8]: https://downloads.sourceforge.net/portableapps/PortableApps.com_Application_Template_3.9.2.zip "PortableApps.com Application Template 3.9.2"
-[9]: https://liberapay.com/LibreSprite/ "Support LibreSprite development"
+1. [PortableApps.com Format specification](https://portableapps.com/development/portableapps.com_format)
+2. [PortableApps.com Launcher manual](https://portableapps.com/manuals/PortableApps.comLauncher/)
+3. [PortableApps.com Launcher release checklist](https://portableapps.com/manuals/PortableApps.comLauncher/topics/checklist.html)
+4. [PortableApps.com Launcher 2.2.9](https://portableapps.com/apps/development/portableapps.com_launcher)
+5. [PortableApps.com Installer 3.9.18](https://portableapps.com/apps/development/portableapps.com_installer)
+6. [LibreSprite v1.1 release](https://github.com/LibreSprite/LibreSprite/releases/tag/v1.1)
+7. [LibreSprite official repository](https://github.com/LibreSprite/LibreSprite)
+8. [PortableApps.com Application Template 3.9.2](https://downloads.sourceforge.net/portableapps/PortableApps.com_Application_Template_3.9.2.zip)
+9. [Support LibreSprite development](https://liberapay.com/LibreSprite/)
